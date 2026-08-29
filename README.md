@@ -1,50 +1,45 @@
-# Welcome to your Expo app 👋
+# 📰 NewsReader
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A modern mobile news application built with **React Native and Expo** that allows users to browse the latest news, explore categories, search for articles, read article details, and save their favorite articles locally.
 
-## Get started
+## 📱 Features
 
-1. Install dependencies
+- 📰 Browse the latest news from a real News API
+- 📂 Browse news by categories
+- 🔍 Search for news articles
+- 📄 View detailed article information
+- 🔗 Open the full article in the browser
+- 🔖 Save favorite articles as bookmarks
+- 💾 Persistent bookmarks using AsyncStorage
+- 🗑️ Remove saved bookmarks
+- 🖼️ Display article images
+- 🔄 Pull-to-refresh latest news
 
-   ```bash
-   npm install
-   ```
+## 🛠️ Tech Stack
 
-2. Start the app
+- **React Native**
+- **Expo**
+- **Expo Router** for navigation
+- **NewsAPI** for real-time news data
+- **AsyncStorage** for local data persistence
+- **TypeScript**
 
-   ```bash
-   npx expo start
-   ```
+## 📂 Project Structure
 
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+```text
+NewsReader/
+│
+├── app/
+│   ├── index.tsx              # Home screen and news list
+│   ├── bookmarks.tsx          # Saved articles screen
+│   ├── article/
+│   │   └── [id].tsx           # Dynamic article details screen
+│   └── _layout.tsx            # App navigation layout
+│
+├── services/
+│   ├── newsApi.ts             # News API requests
+│   └── bookmarkService.ts     # Bookmark storage logic
+│
+├── .env                       # Environment variables (not committed)
+├── package.json
+└── README.md
